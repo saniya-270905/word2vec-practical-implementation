@@ -72,5 +72,5 @@ Note: The model is large and is downloaded automatically when loading it for the
 
 ## Author
 
-Sakshi Terdale
+Saniya Bhaladar
 
